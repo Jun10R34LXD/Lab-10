@@ -11,9 +11,6 @@ public class Adjunct extends Employee
     private double hours;
     private double hrRate;
 
-    /**
-     * Default constructor. Uses the Employee defaults with 0 hours and a 0 hourly rate.
-     */
     public Adjunct()
     {
         super();
